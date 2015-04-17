@@ -1,0 +1,16 @@
+##Tortoise SVN
+http://tortoisesvn.net/downloads.html
+
+##PSoC Creator
+01.08.2014 - controller not in device list
+- Problem: PsoC Creator 3.0 will not compile device CY8C55*AXI-060 
+- Reason: Device no longer supported. (does not appear in device list) 
+- Solution: Using PsoC Creator 2.2 
+20.10.2014 - linker problem
+- Problem: linker or compiler does not distinguish between "BAL_SendMsg" and 2BAL_SendServoMsg", calling BAL_SendServoMsg resulted in executing "BAL_SendMsg" 
+- Reason: Unknown, probably function name too long 
+- Solution: Renaming functions 
+
+##USB to UART Bridge
+- Driver: http://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx - Manual: http://www.silabs.com/Support%20Documents/TechnicalDocs/an197.pdf
+- Terminal-Tool: RealTerm
