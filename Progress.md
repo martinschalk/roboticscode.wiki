@@ -1,0 +1,33 @@
+## 27.07.2014
+- Project started 
+- SVN server and wiki page prepared 
+- prototype of bus created 
+## 15.08.2014
+- Problem with new PSoC Creator 3.0 solved
+- Software timer module created and tested 
+- Bus implemented (hal, bpl, bal) 
+- Bus tests with second uart 
+## 11.10.2014
+- Servo messages !Ping() and CheckResponse() prepared 
+- Error codes of Response Packet implemented
+
+## 20.10.2014
+- Transmit chain tested and revised - fixed linker problem (!BAL_SendMsg = !BAL_SendServoMsg)
+
+## 13.01.2015
+- structure of motor message revised and adjusted in bal and bpl module (not yet tested)
+## 20.01.2015
+- USB to UART Bridge driver installed 
+- RealTerm installed and tested 
+- Psoc Design adjusted (Test Uart deactivated, rx-pin configured as input) 
+- function !HAL_GetByte tested by sending messages with RealTerm --> receiving something different, bit oder inverted? 
+## 12.02.2015
+- task scheduler implemented 
+- bal test added (ping) 
+- error expected in TMR module, probably exceeding number of timers, seems to be a pointer problem 
+## 21.02.2015
+- error module created and RxCount, TxCount registered to be observed by error handler 
+- compiler warning eliminated (cast) 
+- ticket for cm3 reset problem opened at cypress forum: http://www.cypress.com/?app=forum&id=2233&rID=108020 
+## 23.02.2015
+- error found! ring buffer overrunning in function BPL_TransmitMessage() 
