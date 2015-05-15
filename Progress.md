@@ -1,4 +1,7 @@
 ## 14.05.2015
+- error in BPL module found -> ring bugger overflow in function BPL_TransmitMessage
+
+## 14.05.2015
 - Design added ([wiki/Design](https://github.com/martinschalk/roboticscode/wiki/Design))
 - servo message structure revised (length error found)
 
