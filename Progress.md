@@ -1,5 +1,6 @@
 ## 14.05.2015
-- error in BPL module found -> ring bugger overflow in function BPL_TransmitMessage
+- error in BPL module found -> ring buffer overflow in function BPL_TransmitMessage
+- todo: revise design for BPL
 
 ## 14.05.2015
 - Design added ([wiki/Design](https://github.com/martinschalk/roboticscode/wiki/Design))
