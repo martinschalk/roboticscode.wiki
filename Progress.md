@@ -1,3 +1,6 @@
+## 20.05.2015
+- Ring Buffer Module (RBF): design added, basic functions and test for registering buffers implemented
+
 ## 14.05.2015
 - error in BPL module found -> ring buffer overflow in function BPL_TransmitMessage
 - todo: revise design for BPL
