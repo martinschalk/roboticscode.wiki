@@ -8,10 +8,10 @@
 ![Ring Buffer](https://github.com/martinschalk/roboticscode/blob/master/doc/RingBuffer_Byte.png)
 
 # MsgIn
-![Ring Buffer](https://github.com/martinschalk/roboticscode/blob/master/doc/MsgIn.png)
+![Ring Buffer](https://github.com/martinschalk/roboticscode/blob/master/doc/RingBuffer_MsgIn.png)
 
 # FirstMsgOut
-![Ring Buffer](https://github.com/martinschalk/roboticscode/blob/master/doc/FirstMsgOut.png)
+![Ring Buffer](https://github.com/martinschalk/roboticscode/blob/master/doc/RingBuffer_FirstMsgOut.png)
 
 # LastMsgOut
-![Ring Buffer](https://github.com/martinschalk/roboticscode/blob/master/doc/LastMsgOut.png)
+![Ring Buffer](https://github.com/martinschalk/roboticscode/blob/master/doc/RingBuffer_LastMsgOut.png)
