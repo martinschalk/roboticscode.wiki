@@ -17,4 +17,4 @@
 ![RingBuffer_LastMsgOut](https://github.com/martinschalk/roboticscode/blob/master/doc/RingBuffer_LastMsgOut.png)
 
 # BPL
-![RingBuffer_BPL](https://github.com/martinschalk/roboticscode/blob/master/doc/RingBuffer_BPL.png)
+![BPL](https://github.com/martinschalk/roboticscode/blob/master/doc/BPL.png)
