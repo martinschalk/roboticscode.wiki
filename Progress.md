@@ -1,5 +1,5 @@
 ## 28.05.2015
-- Ring Buffer Module Test, error in concept for incrementing / decrementing head or tail
+- Ring Buffer Module Test, error in concept for incrementing / decrementing head or tail (solution ideas: http://en.wikipedia.org/wiki/Circular_buffer)
 - Todo: Revise whole concept
 
 ## 20.05.2015
