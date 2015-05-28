@@ -1,3 +1,7 @@
+## 28.05.2015
+- Ring Buffer Module Test, error in concept for incrementing / decrementing head or tail
+- Todo: Revise whole concept
+
 ## 20.05.2015
 - Ring Buffer Module (RBF): design added, basic functions and test for registering buffers implemented
 
