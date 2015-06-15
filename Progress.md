@@ -1,3 +1,7 @@
+## 16.06.2015
+- Ring Buffer Module revised, zero byte implemented for head = tail.
+- Test almost complete, Todo: revise RBF_ucTailByteOut (last length byte not deleted)
+
 ## 28.05.2015
 - Ring Buffer Module Test, error in concept for incrementing / decrementing head or tail (solution ideas: http://en.wikipedia.org/wiki/Circular_buffer)
 - Todo: Revise whole concept
