@@ -1,3 +1,7 @@
+## 23.07.2015
+- BPL module revised (now using ring buffer module)
+- BPL module test activated (to be tested!)
+
 ## 16.06.2015
 - Ring Buffer Module revised, zero byte implemented for head = tail.
 - Test almost complete, Todo: revise RBF_ucTailByteOut (last length byte not deleted)
