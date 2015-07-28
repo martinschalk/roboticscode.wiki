@@ -1,3 +1,7 @@
+##28.07.2015
+- diabling rx-isr in HAL_TransmitByte() eliminated (error)
+- TODO: implement idle detection
+
 ## 23.07.2015
 - BPL module revised (now using ring buffer module)
 - BPL module test activated (to be tested!)
