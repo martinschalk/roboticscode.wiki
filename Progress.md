@@ -1,6 +1,7 @@
 ##28.07.2015
-- diabling rx-isr in HAL_TransmitByte() eliminated (error)
-- TODO: implement idle detection
+- disabling rx-isr in HAL_TransmitByte() eliminated (error)
+- TODO: implement idle detection, adapt bal layer (motor messages)
+- rx and tx tested successful! seems to work pretty well now :dancers:
 
 ## 23.07.2015
 - BPL module revised (now using ring buffer module)
