@@ -1,3 +1,6 @@
+##21.08.2015
+- TODO: detect incoming messages, acknowledge
+
 ##28.07.2015
 - disabling rx-isr in HAL_TransmitByte() eliminated (error)
 - TODO: implement idle detection, adapt bal layer (motor messages)
