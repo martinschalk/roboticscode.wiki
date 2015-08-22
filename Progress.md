@@ -1,5 +1,5 @@
 ##21.08.2015
-- TODO: detect incoming messages, acknowledge
+- BPL_CDS5500_GetMessage implement to detect incomming servo messages (status packet)
 
 ##28.07.2015
 - disabling rx-isr in HAL_TransmitByte() eliminated (error)
