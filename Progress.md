@@ -1,3 +1,6 @@
+##23.08.2015
+- New project (DrivePlatform3) created because old had wrong relative paths
+
 ##21.08.2015
 - BPL_CDS5500_GetMessage implement to detect incomming servo messages (status packet)
 
