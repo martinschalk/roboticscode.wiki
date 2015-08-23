@@ -1,5 +1,8 @@
 ##23.08.2015
 - New project (DrivePlatform3) created because old had wrong relative paths
+- new module "MOVE" added
+- todo: bpl must wait for response before transmitting next servo message
+- todo: add buffers for "none servo messages"
 
 ##21.08.2015
 - BPL_CDS5500_GetMessage implement to detect incomming servo messages (status packet)
