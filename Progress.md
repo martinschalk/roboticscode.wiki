@@ -1,5 +1,7 @@
 ##06.09.2015
-- RBF_ucReadOnlyFromTail implemented (used to check incomming messages) -> to be tested!
+- RBF_ucReadOnlyFromTail implemented (used to check incomming messages)
+- first (short) test successful
+- todo: implement bal functions for incomming status packet messages
 
 ##23.08.2015
 - New project (DrivePlatform3) created because old had wrong relative paths
