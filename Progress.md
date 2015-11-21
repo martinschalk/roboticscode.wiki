@@ -1,3 +1,7 @@
+##21.11.2015
+- MOV: module revised, new functions implemented etc.
+- BAL: started to implement response handling for received messages (only transmitting msg, if not waiting for response for current motor)
+
 ##06.09.2015
 - RBF_ucReadOnlyFromTail implemented (used to check incomming messages)
 - first (short) test successful
